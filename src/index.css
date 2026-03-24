@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Sukhumvit Set';
+  src: url('./assets/SukhumvitSet-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: 'Sukhumvit Set', ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes cascadeDown {
+  0% { opacity: 0; transform: translateY(-30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.cascade-item {
+  opacity: 0;
+  animation: cascadeDown 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.cascade-delay-1 { animation-delay: 100ms; }
+.cascade-delay-2 { animation-delay: 200ms; }
+.cascade-delay-3 { animation-delay: 300ms; }
